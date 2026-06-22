@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Регистрация — NeuroChat</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-card">
+      <div class="auth-brand">
+        <div class="logo">N</div>
+        <div class="name">NeuroChat</div>
+      </div>
+
+      <h1 class="auth-title">Создать аккаунт</h1>
+      <p class="auth-subtitle">Бесплатно. Займёт меньше минуты.</p>
+
+      <div class="form-message" id="formMessage"></div>
+
+      <form id="registerForm" novalidate>
+        <div class="field">
+          <label for="name">Имя</label>
+          <div class="input-wrap">
+            <input type="text" id="name" name="name" placeholder="Как вас зовут" autocomplete="username" maxlength="100" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <div class="input-wrap">
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="password">Пароль</label>
+          <div class="input-wrap">
+            <input type="password" id="password" name="password" placeholder="Мин. 8 символов, Aa + цифра" autocomplete="new-password" maxlength="128" required />
+            <button type="button" class="toggle-pass" data-target="password" aria-label="Показать пароль">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <div class="pass-strength"><span id="strengthBar"></span></div>
+        </div>
+
+        <div class="field">
+          <label for="password2">Повторите пароль</label>
+          <div class="input-wrap">
+            <input type="password" id="password2" name="password2" placeholder="••••••••" autocomplete="new-password" maxlength="128" required />
+            <button type="button" class="toggle-pass" data-target="password2" aria-label="Показать пароль">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <label class="remember">
+            <input type="checkbox" id="agree" name="agree" required />
+            Я принимаю <a href="#">условия</a>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="submitBtn">Создать аккаунт</button>
+      </form>
+
+      <p class="auth-foot">Уже есть аккаунт? <a href="/">Войти</a></p>
+    </section>
+  </main>
+
+  <script src="/js/api.js?v=8"></script>
+  <script src="/js/auth.js?v=8"></script>
+</body>
+</html>
